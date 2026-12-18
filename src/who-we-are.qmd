@@ -258,24 +258,6 @@ Outside of academics and her professional interests, Hayden enjoys spending time
 
 ::::
 
-### Melissa Waas, Undergraduate Research Assistant {#melissa-waas}
-
-:::: {.columns}
-
-::: {.column width="25%"}
-
-![](images/lab-logo.png){fig-align="left" width="80%"}
-
-:::
-
-::: {.column width="75%"}
-
-<!-- Enter Text here -->
-
-:::
-
-::::
-
 <!-- ---- -->
 
 <!-- ### Brianna Welzmuller, Undergraduate Research Assistant {#brianna-welzmuller}  -->
